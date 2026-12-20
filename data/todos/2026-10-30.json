@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-30",
+  "site": "ellite2",
+  "items": [
+    {
+      "title": "'엘리트 선릉' 검색어 강화",
+      "target_file": null,
+      "why": "11~20위 — 조금만 개선하면 1페이지(10위 이내) 진입 가능",
+      "evidence": "순위 12.0, 노출 1",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12.0,
+      "check": {
+        "method": "manual"
+      },
+      "how_to_check": "자동 판별 불가 — 수동 확인"
+    },
+    {
+      "title": "area.html 노출 급감 원인 점검",
+      "target_file": "area.html",
+      "why": "노출이 크게 줄면 색인·콘텐츠·경쟁 변화 신호",
+      "evidence": "노출 5 → 1 (-80%)",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2.0,
+      "check": {
+        "method": "title_changed",
+        "baseline": "강남 지역별 가라오케 비교 | 신사 논현 역삼 선릉"
+      },
+      "how_to_check": "대상 파일의 <title> 이 이전과 달라졌으면 완료"
+    },
+    {
+      "title": "blog.html 노출 급감 원인 점검",
+      "target_file": "blog.html",
+      "why": "노출이 크게 줄면 색인·콘텐츠·경쟁 변화 신호",
+      "evidence": "노출 4 → 1 (-75%)",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3.0,
+      "check": {
+        "method": "title_changed",
+        "baseline": "블로그 | 강남 엘리트 하이퍼블릭"
+      },
+      "how_to_check": "대상 파일의 <title> 이 이전과 달라졌으면 완료"
+    },
+    {
+      "title": "guide.html 노출 급감 원인 점검",
+      "target_file": "guide.html",
+      "why": "노출이 크게 줄면 색인·콘텐츠·경쟁 변화 신호",
+      "evidence": "노출 2 → 1 (-50%)",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4.0,
+      "check": {
+        "method": "title_changed",
+        "baseline": "이용 가이드 | 강남 하이퍼블릭 완벽 안내"
+      },
+      "how_to_check": "대상 파일의 <title> 이 이전과 달라졌으면 완료"
+    },
+    {
+      "title": "location.html 노출 급감 원인 점검",
+      "target_file": "location.html",
+      "why": "노출이 크게 줄면 색인·콘텐츠·경쟁 변화 신호",
+      "evidence": "노출 5 → 1 (-80%)",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6.0,
+      "check": {
+        "method": "title_changed",
+        "baseline": "강남 가라오케 오시는 길 | 선릉역 엘리트 하이퍼블릭"
+      },
+      "how_to_check": "대상 파일의 <title> 이 이전과 달라졌으면 완료"
+    }
+  ]
+}
