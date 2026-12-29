@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-29",
+ "site": "ellite2",
+ "note": "사이트2 검색 데이터가 10/27 이후 없어 할 일은 데이터 받기와 제목 겹침 정리만",
+ "items": [
+  {
+   "title": "서치콘솔 내보내기 받아 data/gsc/ 에 넣기",
+   "target_file": null,
+   "why": "10/27 이후 데이터 없음",
+   "evidence": "마지막 내보내기 2026-10-27",
+   "impressions": null,
+   "clicks": null,
+   "position": null,
+   "check": {
+    "method": "manual"
+   },
+   "how_to_check": "data/gsc/ 에 2026-12 이후 CSV가 있으면 완료"
+  },
+  {
+   "title": "area.html 제목을 사이트1과 다르게",
+   "target_file": "area.html",
+   "why": "사이트1 gangnam-area-guide.html 과 제목이 같음",
+   "evidence": "강남 지역별 가라오케 비교 | 신사 논현 역삼 선릉",
+   "impressions": null,
+   "clicks": null,
+   "position": null,
+   "check": {
+    "method": "title_changed",
+    "baseline": "강남 지역별 가라오케 비교 | 신사 논현 역삼 선릉"
+   },
+   "how_to_check": "대상 파일의 <title> 이 이전과 달라졌으면 완료"
+  }
+ ]
+}
